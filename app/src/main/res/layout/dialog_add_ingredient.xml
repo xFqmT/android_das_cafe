@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/dialog_background">
+
+    <TextView
+        android:id="@+id/dialog_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add New Ingredient"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1F2937"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/ingredient_name_input"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Name"
+        android:inputType="text"
+        android:background="@drawable/search_background"
+        android:paddingHorizontal="16dp"
+        android:textColor="#000000"
+        android:textColorHint="#666666"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/ingredient_unit_input"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Unit (e.g., gram, ml, kg)"
+        android:inputType="text"
+        android:background="@drawable/search_background"
+        android:paddingHorizontal="16dp"
+        android:textColor="#000000"
+        android:textColorHint="#666666"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/current_stock_input"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Current Stock"
+        android:inputType="numberDecimal"
+        android:background="@drawable/search_background"
+        android:paddingHorizontal="16dp"
+        android:textColor="#000000"
+        android:textColorHint="#666666"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/min_stock_input"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Min Stock Level"
+        android:inputType="numberDecimal"
+        android:background="@drawable/search_background"
+        android:paddingHorizontal="16dp"
+        android:textColor="#000000"
+        android:textColorHint="#666666"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/cost_per_unit_input"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Cost Per Unit (Rp)"
+        android:inputType="numberDecimal"
+        android:background="@drawable/search_background"
+        android:paddingHorizontal="16dp"
+        android:textColor="#000000"
+        android:textColorHint="#666666"
+        android:layout_marginBottom="20dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/cancel_button"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Cancel"
+            android:textColor="#666666"
+            android:background="@drawable/cafe_button_background"
+            android:layout_marginEnd="8dp"
+            android:paddingHorizontal="16dp"
+            android:textSize="14sp"
+            android:minHeight="0dp"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/save_button"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Create Ingredient"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/button_background"
+            android:paddingHorizontal="16dp"
+            android:textSize="14sp"
+            android:minHeight="0dp"
+            android:textAllCaps="false" />
+
+    </LinearLayout>
+
+</LinearLayout>

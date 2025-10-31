@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/dialog_background">
+
+    <TextView
+        android:id="@+id/dialog_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add New Product"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1F2937"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/product_name_input"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Product Name"
+        android:inputType="text"
+        android:background="@drawable/search_background"
+        android:paddingHorizontal="16dp"
+        android:textColor="#000000"
+        android:textColorHint="#666666"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/product_price_input"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Price (Rp)"
+        android:inputType="numberDecimal"
+        android:background="@drawable/search_background"
+        android:paddingHorizontal="16dp"
+        android:textColor="#000000"
+        android:textColorHint="#666666"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/product_stock_input"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Initial Stock"
+        android:inputType="number"
+        android:background="@drawable/search_background"
+        android:paddingHorizontal="16dp"
+        android:textColor="#000000"
+        android:textColorHint="#666666"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/product_description_input"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:hint="Description (Optional)"
+        android:inputType="textMultiLine"
+        android:background="@drawable/search_background"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        android:textColor="#000000"
+        android:textColorHint="#666666"
+        android:gravity="top"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Image Selection Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Product Image (Optional)"
+            android:textSize="14sp"
+            android:textColor="#1F2937"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/product_image_preview"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:background="@drawable/search_background"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_image_placeholder"
+                android:layout_marginEnd="12dp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <Button
+                    android:id="@+id/select_image_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Select Image"
+                    android:textColor="#FFFFFF"
+                    android:background="@drawable/button_background"
+                    android:textSize="12sp"
+                    android:minHeight="0dp"
+                    android:textAllCaps="false"
+                    android:layout_marginBottom="8dp" />
+
+                <Button
+                    android:id="@+id/remove_image_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:text="Remove Image"
+                    android:textColor="#666666"
+                    android:background="@drawable/cafe_button_background"
+                    android:textSize="12sp"
+                    android:minHeight="0dp"
+                    android:textAllCaps="false"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/cancel_button"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Cancel"
+            android:textColor="#666666"
+            android:background="@drawable/cafe_button_background"
+            android:layout_marginEnd="8dp"
+            android:paddingHorizontal="16dp"
+            android:textSize="14sp"
+            android:minHeight="0dp"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/save_button"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Create Product"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/button_background"
+            android:paddingHorizontal="16dp"
+            android:textSize="14sp"
+            android:minHeight="0dp"
+            android:textAllCaps="false" />
+
+    </LinearLayout>
+
+</LinearLayout>

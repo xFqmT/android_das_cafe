@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Main Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@color/cafe_background">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageButton
+                android:id="@+id/menu_button"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_menu"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Menu" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sales Report"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#7A5B5B"
+            android:layout_marginStart="16dp" />
+
+    </LinearLayout>
+
+    <!-- Filters Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/rounded_white"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <!-- Search Bar -->
+        <EditText
+            android:id="@+id/search_edit_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Search by order ID or staff..."
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:padding="12dp"
+            android:background="@drawable/search_background"
+            android:drawableStart="@drawable/ic_search"
+            android:drawablePadding="8dp"
+            android:layout_marginBottom="12dp"
+            android:inputType="text" />
+
+        <!-- Date Range -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:id="@+id/start_date_text"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:background="#FFF8F0"
+                android:gravity="center"
+                android:text="Start Date"
+                android:textColor="#7A5B5B"
+                android:layout_marginEnd="8dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/end_date_text"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:background="#FFF8F0"
+                android:gravity="center"
+                android:text="End Date"
+                android:textColor="#7A5B5B"
+                android:layout_marginStart="8dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+        </LinearLayout>
+
+        <!-- Total Sales -->
+        <TextView
+            android:id="@+id/total_sales_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total: Rp 0"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#7A5B5B"
+            android:gravity="center"
+            android:padding="12dp"
+            android:background="#FFF8F0" />
+
+    </LinearLayout>
+
+    <!-- Sales List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/sales_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Pagination Controls -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/rounded_white"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/page_info_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Page 1 of 1 (0 orders)"
+            android:textSize="14sp"
+            android:textColor="#7A5B5B" />
+
+        <Button
+            android:id="@+id/load_more_button"
+            android:layout_width="wrap_content"
+            android:layout_height="46dp"
+            android:text="Load More"
+            android:textSize="13sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/button_background"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="10dp"
+            android:minHeight="0dp"
+            android:textAllCaps="false"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Sidebar -->
+    <include
+        android:id="@+id/sidebar"
+        layout="@layout/sidebar_layout"
+        android:layout_width="280dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:clickable="true"
+        android:focusable="true" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

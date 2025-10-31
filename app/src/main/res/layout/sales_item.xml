@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_margin="8dp"
+    android:background="@drawable/rounded_white"
+    android:padding="16dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <!-- Order ID and Staff -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/order_id_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="#123"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#7A5B5B" />
+
+        <TextView
+            android:id="@+id/staff_name_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Staff Name"
+            android:textSize="14sp"
+            android:textColor="#666666" />
+
+    </LinearLayout>
+
+    <!-- Total Amount and Payment Method -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/total_amount_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Rp 25,000"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#333333" />
+
+        <TextView
+            android:id="@+id/payment_method_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cash"
+            android:background="#FFF8F0"
+            android:padding="6dp"
+            android:textSize="12sp"
+            android:textColor="#7A5B5B" />
+
+    </LinearLayout>
+
+    <!-- Date and Time -->
+    <TextView
+        android:id="@+id/order_date_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="24 Sep, 14:30"
+        android:textSize="14sp"
+        android:textColor="#666666" />
+
+    <!-- View Details Indicator -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tap to view details"
+        android:textSize="12sp"
+        android:textColor="#7A5B5B"
+        android:gravity="end"
+        android:layout_marginTop="8dp"
+        android:textStyle="italic" />
+
+</LinearLayout>
